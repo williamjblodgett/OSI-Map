@@ -1,14 +1,64 @@
 {
   "schemaVersion": 1,
   "dataset": "disasters",
-  "generatedAt": "2026-12-18T05:30:37.208Z",
-  "dataAsOf": "2026-12-18T05:30:37.208Z",
+  "generatedAt": "2026-12-18T12:54:57.068Z",
+  "dataAsOf": "2026-12-18T12:54:57.068Z",
   "status": "ok",
   "source": {
     "name": "Global Disaster Alert and Coordination System (GDACS)",
     "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;DR;WF&fromdate=2026-12-11&todate=2026-12-18&alertlevel=red;orange;green"
   },
   "items": [
+    {
+      "id": "gdacs-eq-1583187",
+      "title": "Earthquake in Chile",
+      "category": "EQ",
+      "alertLevel": "green",
+      "lat": -23.1834,
+      "lng": -67.831,
+      "publishedAt": "2026-12-18T10:29:22.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1583187&episodeid=1753159&eventtype=EQ"
+    },
+    {
+      "id": "gdacs-eq-1583188",
+      "title": "Earthquake in South Of Fiji Islands",
+      "category": "EQ",
+      "alertLevel": "green",
+      "lat": -20.8146,
+      "lng": 177.2728,
+      "publishedAt": "2026-12-18T10:13:23.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1583188&episodeid=1753162&eventtype=EQ"
+    },
+    {
+      "id": "gdacs-eq-1583181",
+      "title": "Earthquake in Vanuatu",
+      "category": "EQ",
+      "alertLevel": "green",
+      "lat": -12.3537,
+      "lng": 165.7096,
+      "publishedAt": "2026-12-18T08:57:58.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1583181&episodeid=1753149&eventtype=EQ"
+    },
+    {
+      "id": "gdacs-eq-1583169",
+      "title": "Earthquake in Indonesia",
+      "category": "EQ",
+      "alertLevel": "green",
+      "lat": -9.4871,
+      "lng": 121.3981,
+      "publishedAt": "2026-12-18T07:06:48.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1583169&episodeid=1753138&eventtype=EQ"
+    },
+    {
+      "id": "gdacs-eq-1583168",
+      "title": "Earthquake in South Of Fiji Islands",
+      "category": "EQ",
+      "alertLevel": "green",
+      "lat": -24.3155,
+      "lng": -179.9781,
+      "publishedAt": "2026-12-18T06:52:10.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1583168&episodeid=1753134&eventtype=EQ"
+    },
     {
       "id": "gdacs-eq-1583158",
       "title": "Earthquake in Solomon Islands",
@@ -50,274 +100,64 @@
       "url": "https://www.gdacs.org/report.aspx?eventid=1583137&episodeid=1753099&eventtype=EQ"
     },
     {
-      "id": "gdacs-eq-1583105",
-      "title": "Earthquake in South Sandwich Islands Region",
-      "category": "EQ",
-      "alertLevel": "green",
-      "lat": -58.9473,
-      "lng": -25.6355,
-      "publishedAt": "2026-12-17T18:57:20.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1583105&episodeid=1753064&eventtype=EQ"
-    },
-    {
-      "id": "gdacs-eq-1583093",
-      "title": "Earthquake in Bonin Islands, Japan Region",
-      "category": "EQ",
-      "alertLevel": "green",
-      "lat": 27.964,
-      "lng": 139.6236,
-      "publishedAt": "2026-12-17T16:53:14.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1583093&episodeid=1753052&eventtype=EQ"
-    },
-    {
-      "id": "gdacs-dr-1027462",
-      "title": "Drought in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam",
-      "category": "DR",
-      "alertLevel": "green",
-      "lat": 25.207,
-      "lng": 97.635,
-      "publishedAt": "2026-05-21T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=5&eventtype=DR"
-    },
-    {
-      "id": "gdacs-dr-1018546",
-      "title": "Drought in United States",
-      "category": "DR",
-      "alertLevel": "green",
-      "lat": 35.699,
-      "lng": -94.77,
-      "publishedAt": "2025-08-21T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1018546&episodeid=23&eventtype=DR"
-    },
-    {
-      "id": "gdacs-dr-1027737",
-      "title": "Drought in New Zealand",
-      "category": "DR",
-      "alertLevel": "green",
-      "lat": -37.709,
-      "lng": 175.282,
-      "publishedAt": "2026-07-21T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1027737&episodeid=4&eventtype=DR"
-    },
-    {
-      "id": "gdacs-dr-1027575",
-      "title": "Drought in India",
-      "category": "DR",
-      "alertLevel": "green",
-      "lat": 17.97,
-      "lng": 76.692,
-      "publishedAt": "2026-06-21T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1027575&episodeid=11&eventtype=DR"
-    },
-    {
-      "id": "gdacs-dr-1027491",
-      "title": "Drought in China, Kyrgyzstan, Kazakhstan, Mongolia",
-      "category": "DR",
-      "alertLevel": "green",
-      "lat": 45.131,
-      "lng": 78.457,
-      "publishedAt": "2026-06-21T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1027491&episodeid=15&eventtype=DR"
-    },
-    {
-      "id": "gdacs-dr-1015915",
-      "title": "Drought in Brazil",
-      "category": "DR",
-      "alertLevel": "green",
-      "lat": -11.514,
-      "lng": -38.157,
-      "publishedAt": "2022-09-21T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1015915&episodeid=9&eventtype=DR"
-    },
-    {
-      "id": "gdacs-dr-1027450",
-      "title": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
-      "category": "DR",
-      "alertLevel": "orange",
-      "lat": 8.791,
-      "lng": 30.392,
-      "publishedAt": "2026-05-21T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=16&eventtype=DR"
-    },
-    {
-      "id": "gdacs-dr-1027449",
-      "title": "Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
-      "category": "DR",
-      "alertLevel": "orange",
-      "lat": 17.245,
-      "lng": -93.728,
-      "publishedAt": "2026-05-11T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=17&eventtype=DR"
-    },
-    {
-      "id": "gdacs-dr-1023877",
-      "title": "Drought in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
-      "category": "DR",
-      "alertLevel": "orange",
-      "lat": 8.506,
-      "lng": -69.478,
-      "publishedAt": "2022-09-21T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=17&eventtype=DR"
-    },
-    {
-      "id": "gdacs-dr-1018545",
-      "title": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
-      "category": "DR",
-      "alertLevel": "orange",
-      "lat": 13.746,
-      "lng": 107.999,
-      "publishedAt": "2026-03-21T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=23&eventtype=DR"
-    },
-    {
-      "id": "gdacs-dr-1018344",
-      "title": "Drought in Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea",
-      "category": "DR",
-      "alertLevel": "green",
-      "lat": 0.255,
-      "lng": 10.987,
-      "publishedAt": "2025-12-21T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1018344&episodeid=31&eventtype=DR"
-    },
-    {
-      "id": "gdacs-dr-1018431",
-      "title": "Drought in Madagascar",
-      "category": "DR",
-      "alertLevel": "green",
-      "lat": -16.065,
-      "lng": 48.348,
-      "publishedAt": "2025-11-21T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1018431&episodeid=23&eventtype=DR"
-    },
-    {
-      "id": "gdacs-dr-1018332",
-      "title": "Drought in Albania, Austria, Bosnia  and  Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine, ",
-      "category": "DR",
-      "alertLevel": "orange",
-      "lat": 47.239,
-      "lng": 14.173,
-      "publishedAt": "2025-12-21T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1018332&episodeid=30&eventtype=DR"
-    },
-    {
-      "id": "gdacs-eq-1583085",
-      "title": "Earthquake in Indonesia",
-      "category": "EQ",
-      "alertLevel": "green",
-      "lat": -7.7548,
-      "lng": 120.4365,
-      "publishedAt": "2026-12-17T15:42:26.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1583085&episodeid=1753043&eventtype=EQ"
-    },
-    {
-      "id": "gdacs-eq-1583079",
-      "title": "Earthquake in Indonesia",
-      "category": "EQ",
-      "alertLevel": "green",
-      "lat": -7.8869,
-      "lng": 120.3596,
-      "publishedAt": "2026-12-17T14:36:57.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1583079&episodeid=1753036&eventtype=EQ"
-    },
-    {
-      "id": "gdacs-eq-1583042",
-      "title": "Earthquake in United States",
-      "category": "EQ",
-      "alertLevel": "green",
-      "lat": 53.7164,
-      "lng": -161.1537,
-      "publishedAt": "2026-12-17T10:25:11.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1583042&episodeid=1752999&eventtype=EQ"
-    },
-    {
-      "id": "gdacs-eq-1583038",
-      "title": "Earthquake in Fiji Islands Region",
-      "category": "EQ",
-      "alertLevel": "green",
-      "lat": -15.7773,
-      "lng": -177.5108,
-      "publishedAt": "2026-12-17T09:27:56.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1583038&episodeid=1752992&eventtype=EQ"
-    },
-    {
-      "id": "gdacs-eq-1583030",
-      "title": "Earthquake in South Of Africa",
-      "category": "EQ",
-      "alertLevel": "green",
-      "lat": -52.726,
-      "lng": 25.7779,
-      "publishedAt": "2026-12-17T08:18:47.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1583030&episodeid=1752983&eventtype=EQ"
-    },
-    {
-      "id": "gdacs-fl-1104253",
-      "title": "Flood in Indonesia",
+      "id": "gdacs-fl-1104324",
+      "title": "Flood in Bolivia",
       "category": "FL",
       "alertLevel": "green",
-      "lat": -0.1322,
-      "lng": 111.0969,
-      "publishedAt": "2026-10-24T01:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=121&eventtype=FL"
+      "lat": -14,
+      "lng": -65,
+      "publishedAt": "2026-12-15T01:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=2&eventtype=FL"
     },
     {
-      "id": "gdacs-wf-1034399",
-      "title": "Forest fires in India",
-      "category": "WF",
+      "id": "gdacs-fl-1104325",
+      "title": "Flood in Ecuador, Indonesia",
+      "category": "FL",
       "alertLevel": "green",
-      "lat": 25.0874,
-      "lng": 83.9201,
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034399&episodeid=13&eventtype=WF"
+      "lat": -2.1901,
+      "lng": -79.8869,
+      "publishedAt": "2026-12-16T01:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=1&eventtype=FL"
     },
     {
-      "id": "gdacs-wf-1034478",
-      "title": "Forest fires in Benin, Burkina Faso",
-      "category": "WF",
+      "id": "gdacs-fl-1104326",
+      "title": "Flood in Peru",
+      "category": "FL",
       "alertLevel": "green",
-      "lat": 11.1607,
-      "lng": 1.3532,
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034478&episodeid=7&eventtype=WF"
+      "lat": -13,
+      "lng": -75,
+      "publishedAt": "2026-12-16T01:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=1&eventtype=FL"
     },
     {
-      "id": "gdacs-wf-1034521",
-      "title": "Forest fires in Australia",
-      "category": "WF",
+      "id": "gdacs-fl-1104216",
+      "title": "Flood in Brazil",
+      "category": "FL",
       "alertLevel": "green",
-      "lat": -17.5171,
-      "lng": 145.1635,
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034521&episodeid=9&eventtype=WF"
+      "lat": -19.8876,
+      "lng": -43.8245,
+      "publishedAt": "2026-10-01T01:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=14&eventtype=FL"
     },
     {
       "id": "gdacs-wf-1034305",
       "title": "Forest fires in Australia",
       "category": "WF",
       "alertLevel": "green",
-      "lat": -19.9179,
-      "lng": 143.6602,
+      "lat": -19.9173,
+      "lng": 143.6603,
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034305&episodeid=30&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034325",
-      "title": "Forest fires in Ghana",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 7.3912,
-      "lng": -0.8391,
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034325&episodeid=15&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034305&episodeid=32&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034326",
       "title": "Forest fires in Australia",
       "category": "WF",
       "alertLevel": "green",
-      "lat": -17.8439,
+      "lat": -17.845,
       "lng": 144.6844,
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034326&episodeid=24&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034326&episodeid=26&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034342",
@@ -327,17 +167,17 @@
       "lat": -42.4694,
       "lng": 147.8486,
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034342&episodeid=15&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034342&episodeid=16&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034382",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 6.929,
-      "lng": 27.0497,
+      "lat": 6.9294,
+      "lng": 27.0494,
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034382&episodeid=17&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034382&episodeid=18&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034457",
@@ -347,177 +187,117 @@
       "lat": -0.6484,
       "lng": -51.7274,
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034457&episodeid=11&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034457&episodeid=12&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034458",
       "title": "Forest fires in Australia",
       "category": "WF",
       "alertLevel": "green",
-      "lat": -18.7324,
-      "lng": 143.8229,
+      "lat": -18.731,
+      "lng": 143.8209,
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034458&episodeid=17&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034458&episodeid=19&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034477",
       "title": "Forest fires in Australia",
       "category": "WF",
       "alertLevel": "green",
-      "lat": -19.5838,
-      "lng": 146.6181,
+      "lat": -19.584,
+      "lng": 146.6178,
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034477&episodeid=6&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034585",
-      "title": "Forest fires in South Sudan, Sudan",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 9.4714,
-      "lng": 29.5329,
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034585&episodeid=1&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034477&episodeid=7&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034261",
       "title": "Forest fires in Australia",
       "category": "WF",
       "alertLevel": "green",
-      "lat": -17.4994,
-      "lng": 144.2419,
+      "lat": -17.5,
+      "lng": 144.2406,
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034261&episodeid=31&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034261&episodeid=33&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034318",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 6.7914,
-      "lng": 26.974,
+      "lat": 6.7918,
+      "lng": 26.9755,
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034318&episodeid=17&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034318&episodeid=18&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034378",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 9.1827,
-      "lng": 31.18,
+      "lat": 9.1828,
+      "lng": 31.1802,
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034378&episodeid=12&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034378&episodeid=13&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034380",
       "title": "Forest fires in Australia",
       "category": "WF",
       "alertLevel": "green",
-      "lat": -19.0848,
-      "lng": 143.1395,
+      "lat": -19.085,
+      "lng": 143.1397,
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034380&episodeid=13&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034418",
-      "title": "Forest fires in Australia",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": -16.5726,
-      "lng": 134.6684,
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034418&episodeid=13&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034426",
-      "title": "Forest fires in Central African Republic",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 8.8533,
-      "lng": 21.2364,
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034426&episodeid=9&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034380&episodeid=14&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034465",
       "title": "Forest fires in Central African Republic",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 8.8214,
-      "lng": 22.1461,
+      "lat": 8.8231,
+      "lng": 22.1448,
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034465&episodeid=5&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034465&episodeid=6&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034486",
       "title": "Forest fires in India",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 25.1673,
-      "lng": 84.03,
+      "lat": 25.1678,
+      "lng": 84.0292,
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034486&episodeid=6&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034486&episodeid=7&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034519",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 6.616,
-      "lng": 27.1213,
+      "lat": 6.6167,
+      "lng": 27.1232,
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034519&episodeid=4&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034520",
-      "title": "Forest fires in Nigeria",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 7.6449,
-      "lng": 8.1617,
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034520&episodeid=3&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034519&episodeid=5&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034324",
       "title": "Forest fires in Benin, Burkina Faso",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 10.9791,
-      "lng": 1.3523,
+      "lat": 10.9794,
+      "lng": 1.3518,
       "publishedAt": "2026-12-05T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034324&episodeid=18&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034340",
-      "title": "Forest fires in Australia",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": -14.4796,
-      "lng": 134.2851,
-      "publishedAt": "2026-12-05T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034340&episodeid=10&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034324&episodeid=19&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034371",
       "title": "Forest fires in South Sudan, Central African Republic",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 7.5732,
-      "lng": 25.2812,
+      "lat": 7.5717,
+      "lng": 25.2784,
       "publishedAt": "2026-12-05T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034371&episodeid=20&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034396",
-      "title": "Forest fires in Côte d'Ivoire",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 9.3746,
-      "lng": -3.8528,
-      "publishedAt": "2026-12-05T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034396&episodeid=11&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034371&episodeid=21&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034398",
@@ -527,487 +307,707 @@
       "lat": 7.243,
       "lng": 33.6884,
       "publishedAt": "2026-12-05T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034398&episodeid=12&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034398&episodeid=13&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034424",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 5.5513,
-      "lng": 29.001,
+      "lat": 5.5528,
+      "lng": 29.0021,
       "publishedAt": "2026-12-05T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034424&episodeid=9&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034453",
-      "title": "Forest fires in Ghana",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 10.0196,
-      "lng": -0.5767,
-      "publishedAt": "2026-12-05T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034453&episodeid=7&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034424&episodeid=10&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034475",
       "title": "Forest fires in Australia",
       "category": "WF",
       "alertLevel": "green",
-      "lat": -12.2842,
-      "lng": 142.8194,
+      "lat": -12.2858,
+      "lng": 142.814,
       "publishedAt": "2026-12-05T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034475&episodeid=11&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034475&episodeid=13&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034476",
       "title": "Forest fires in Nigeria",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 8.0204,
-      "lng": 6.3713,
+      "lat": 8.0202,
+      "lng": 6.3709,
       "publishedAt": "2026-12-05T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034476&episodeid=7&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034518",
-      "title": "Forest fires in Central African Republic, South Sudan",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 7.9618,
-      "lng": 24.3859,
-      "publishedAt": "2026-12-05T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034518&episodeid=3&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034476&episodeid=8&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034554",
       "title": "Forest fires in Ghana",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 9.2408,
-      "lng": -1.4122,
+      "lat": 9.242,
+      "lng": -1.4125,
       "publishedAt": "2026-12-05T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034554&episodeid=3&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034554&episodeid=4&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034584",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 6.3381,
-      "lng": 30.1935,
+      "lat": 6.3385,
+      "lng": 30.1934,
       "publishedAt": "2026-12-05T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034584&episodeid=2&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034584&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034606",
+      "title": "Forest fires in Ethiopia, South Sudan",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 8.6337,
+      "lng": 33.386,
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034606&episodeid=1&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034339",
       "title": "Forest fires in Australia",
       "category": "WF",
       "alertLevel": "green",
-      "lat": -17.0752,
-      "lng": 144.4625,
+      "lat": -17.0762,
+      "lng": 144.4629,
       "publishedAt": "2026-12-06T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034339&episodeid=7&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034452",
-      "title": "Forest fires in Ghana",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 7.0729,
-      "lng": -0.3759,
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034452&episodeid=6&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034516",
-      "title": "Forest fires in South Sudan",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 6.4326,
-      "lng": 28.4125,
-      "publishedAt": "2026-12-06T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034516&episodeid=3&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034339&episodeid=9&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034517",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 6.6459,
-      "lng": 27.7143,
+      "lat": 6.656,
+      "lng": 27.7189,
       "publishedAt": "2026-12-06T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034517&episodeid=8&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034517&episodeid=9&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034356",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 6.5719,
-      "lng": 26.8604,
+      "lat": 6.5723,
+      "lng": 26.86,
       "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034356&episodeid=17&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034362",
-      "title": "Forest fires in Ghana",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 9.7318,
-      "lng": -0.8613,
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034362&episodeid=9&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034356&episodeid=18&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034363",
       "title": "Forest fires in Ghana",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 7.9421,
-      "lng": -0.2839,
+      "lat": 7.943,
+      "lng": -0.2838,
       "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034363&episodeid=7&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034363&episodeid=8&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034366",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 6.3191,
-      "lng": 28.3568,
+      "lat": 6.3192,
+      "lng": 28.357,
       "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034366&episodeid=12&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034390",
-      "title": "Forest fires in Australia",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": -32.3212,
-      "lng": 119.8758,
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034390&episodeid=16&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034421",
-      "title": "Forest fires in South Sudan",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 4.9885,
-      "lng": 28.6859,
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034421&episodeid=8&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034430",
-      "title": "Forest fires in Ethiopia, South Sudan",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 8.7334,
-      "lng": 33.8516,
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034430&episodeid=12&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034431",
-      "title": "Forest fires in South Sudan",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 5.81,
-      "lng": 29.137,
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034431&episodeid=8&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034366&episodeid=13&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034445",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 6.7161,
-      "lng": 27.2297,
+      "lat": 6.7166,
+      "lng": 27.2306,
       "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034445&episodeid=4&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034451",
-      "title": "Forest fires in Central African Republic",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 7.7112,
-      "lng": 20.3678,
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034451&episodeid=10&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034445&episodeid=5&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034471",
       "title": "Forest fires in Central African Republic, Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 8.6006,
-      "lng": 23.8014,
+      "lat": 8.5986,
+      "lng": 23.803,
       "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034471&episodeid=9&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034472",
-      "title": "Forest fires in South Sudan",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 6.3418,
-      "lng": 27.9637,
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034472&episodeid=5&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034473",
-      "title": "Forest fires in Ghana",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 9.486,
-      "lng": -2.0411,
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034473&episodeid=5&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034514",
-      "title": "Forest fires in Nigeria",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 8.3548,
-      "lng": 5.4024,
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034514&episodeid=4&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034515",
-      "title": "Forest fires in Ghana, Togo",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 8.4815,
-      "lng": 0.8131,
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034515&episodeid=3&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034471&episodeid=10&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034596",
       "title": "Forest fires in Nigeria",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 8.1813,
-      "lng": 5.3976,
+      "lat": 8.1816,
+      "lng": 5.3973,
       "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034596&episodeid=1&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034597",
-      "title": "Forest fires in Ghana",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 7.8094,
-      "lng": -0.6156,
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034597&episodeid=1&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034348",
-      "title": "Forest fires in Nigeria",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 8.5628,
-      "lng": 5.428,
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034348&episodeid=13&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034481",
-      "title": "Forest fires in Central African Republic, Sudan",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 8.5415,
-      "lng": 23.7944,
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034481&episodeid=6&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034596&episodeid=2&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034484",
       "title": "Forest fires in Australia",
       "category": "WF",
       "alertLevel": "green",
-      "lat": -18.1336,
-      "lng": 145.5397,
+      "lat": -18.1325,
+      "lng": 145.5403,
       "publishedAt": "2026-12-08T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034484&episodeid=9&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034498",
-      "title": "Forest fires in South Sudan",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 7.9161,
-      "lng": 25.5952,
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034498&episodeid=7&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034513",
-      "title": "Forest fires in Ghana",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 7.0212,
-      "lng": -0.6865,
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034513&episodeid=4&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034484&episodeid=11&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034550",
       "title": "Forest fires in Nigeria",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 8.279,
-      "lng": 5.2909,
+      "lat": 8.2793,
+      "lng": 5.2907,
       "publishedAt": "2026-12-08T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034550&episodeid=3&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034550&episodeid=4&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034551",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 7.1425,
-      "lng": 30.4201,
+      "lat": 7.1421,
+      "lng": 30.4198,
       "publishedAt": "2026-12-08T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034551&episodeid=4&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034551&episodeid=5&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034553",
       "title": "Forest fires in Australia",
       "category": "WF",
       "alertLevel": "green",
-      "lat": -18.9062,
-      "lng": 145.8576,
+      "lat": -18.9059,
+      "lng": 145.8575,
       "publishedAt": "2026-12-08T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034553&episodeid=5&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034553&episodeid=7&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034572",
       "title": "Forest fires in Australia",
       "category": "WF",
       "alertLevel": "green",
-      "lat": -13.4068,
-      "lng": 142.7049,
+      "lat": -13.4077,
+      "lng": 142.7076,
       "publishedAt": "2026-12-08T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034572&episodeid=2&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034583",
-      "title": "Forest fires in South Sudan, Uganda",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 4.0937,
-      "lng": 31.7884,
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034583&episodeid=1&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034595",
-      "title": "Forest fires in Ghana",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 9.0935,
-      "lng": -1.0776,
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034595&episodeid=1&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034415",
-      "title": "Forest fires in South Sudan, Central African Republic",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 6.5472,
-      "lng": 26.3909,
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034415&episodeid=11&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034572&episodeid=4&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034441",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 5.807,
-      "lng": 28.9455,
+      "lat": 5.8085,
+      "lng": 28.946,
       "publishedAt": "2026-12-09T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034441&episodeid=12&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034441&episodeid=13&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034442",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 5.6616,
-      "lng": 29.4349,
+      "lat": 5.662,
+      "lng": 29.4352,
       "publishedAt": "2026-12-09T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034442&episodeid=12&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034442&episodeid=13&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034469",
       "title": "Forest fires in South Sudan, Central African Republic",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 7.3378,
-      "lng": 25.9505,
+      "lat": 7.3385,
+      "lng": 25.9501,
       "publishedAt": "2026-12-09T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034469&episodeid=9&eventtype=WF"
-    },
-    {
-      "id": "gdacs-wf-1034483",
-      "title": "Forest fires in South Sudan",
-      "category": "WF",
-      "alertLevel": "green",
-      "lat": 6.1755,
-      "lng": 28.7798,
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034483&episodeid=6&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034469&episodeid=10&eventtype=WF"
     },
     {
       "id": "gdacs-wf-1034495",
       "title": "Forest fires in South Sudan, Central African Republic",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 7.1514,
-      "lng": 26.2249,
+      "lat": 7.1519,
+      "lng": 26.2247,
       "publishedAt": "2026-12-09T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034495&episodeid=7&eventtype=WF"
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034495&episodeid=8&eventtype=WF"
     },
     {
-      "id": "gdacs-wf-1034496",
+      "id": "gdacs-wf-1034512",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 6.5203,
+      "lng": 26.1655,
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034512&episodeid=2&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034490",
+      "title": "Forest fires in Central African Republic, South Sudan",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 7.9942,
+      "lng": 24.2467,
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034490&episodeid=8&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034491",
       "title": "Forest fires in South Sudan",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 5.3516,
-      "lng": 29.975,
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034496&episodeid=5&eventtype=WF"
+      "lat": 5.9366,
+      "lng": 28.1836,
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034491&episodeid=7&eventtype=WF"
     },
     {
-      "id": "gdacs-wf-1034497",
+      "id": "gdacs-wf-1034493",
+      "title": "Forest fires in South Sudan",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 5.9034,
+      "lng": 28.6477,
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034493&episodeid=7&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034511",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 7.2102,
+      "lng": 25.3363,
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034511&episodeid=7&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034568",
+      "title": "Forest fires in Nigeria",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 13.2446,
+      "lng": 4.5699,
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034568&episodeid=4&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034581",
+      "title": "Forest fires in South Sudan",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 5.6688,
+      "lng": 28.9683,
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034581&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034605",
       "title": "Forest fires in Australia",
       "category": "WF",
       "alertLevel": "green",
-      "lat": -32.4329,
-      "lng": 120.9983,
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034497&episodeid=3&eventtype=WF"
+      "lat": -17.1597,
+      "lng": 144.6594,
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034605&episodeid=1&eventtype=WF"
     },
     {
-      "id": "gdacs-wf-1034569",
-      "title": "Forest fires in Côte d'Ivoire, Burkina Faso",
+      "id": "gdacs-wf-1034436",
+      "title": "Forest fires in Australia",
       "category": "WF",
       "alertLevel": "green",
-      "lat": 9.4395,
-      "lng": -4.2697,
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1034569&episodeid=1&eventtype=WF"
+      "lat": -20.0816,
+      "lng": 143.5178,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034436&episodeid=21&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034447",
+      "title": "Forest fires in Côte d'Ivoire",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 8.8309,
+      "lng": -3.4855,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034447&episodeid=10&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034461",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 6.5971,
+      "lng": 26.6578,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034461&episodeid=12&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034468",
+      "title": "Forest fires in Australia",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": -18.3161,
+      "lng": 143.8421,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034468&episodeid=14&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034506",
+      "title": "Forest fires in Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 8.6036,
+      "lng": 19.7094,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034506&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034508",
+      "title": "Forest fires in Côte d'Ivoire",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 9.1311,
+      "lng": -3.65,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034508&episodeid=6&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034509",
+      "title": "Forest fires in Australia",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": -15.784,
+      "lng": 144.5782,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034509&episodeid=11&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034547",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 7.8103,
+      "lng": 25.0261,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034547&episodeid=5&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034566",
+      "title": "Forest fires in South Sudan",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 6.3769,
+      "lng": 28.8945,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034566&episodeid=4&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034567",
+      "title": "Forest fires in Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 9.2806,
+      "lng": 21.3079,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034567&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034580",
+      "title": "Forest fires in South Sudan",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 6.6228,
+      "lng": 26.7601,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034580&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034593",
+      "title": "Forest fires in Australia",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": -14.6149,
+      "lng": 144.7374,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034593&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034594",
+      "title": "Forest fires in Nigeria",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 8.622,
+      "lng": 5.3653,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034594&episodeid=2&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034603",
+      "title": "Forest fires in Australia",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": -17.6697,
+      "lng": 143.7188,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034603&episodeid=2&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034604",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 6.803,
+      "lng": 26.5159,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034604&episodeid=1&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034466",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 7.3356,
+      "lng": 24.9398,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034466&episodeid=14&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034480",
+      "title": "Forest fires in Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 6.9685,
+      "lng": 24.1301,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034480&episodeid=9&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034489",
+      "title": "Forest fires in South Sudan",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 5.8778,
+      "lng": 28.3191,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034489&episodeid=7&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034504",
+      "title": "Forest fires in Central African Republic, South Sudan, Sudan",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 8.4368,
+      "lng": 24.0293,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034504&episodeid=5&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034524",
+      "title": "Forest fires in Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 7.7359,
+      "lng": 24.644,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034524&episodeid=5&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034525",
+      "title": "Forest fires in Australia",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": -16.9251,
+      "lng": 144.5417,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034525&episodeid=10&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034541",
+      "title": "Forest fires in Central African Republic, South Sudan",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 8.2264,
+      "lng": 23.9831,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034541&episodeid=5&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034542",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 6.1386,
+      "lng": 27.0182,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034542&episodeid=4&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034543",
+      "title": "Forest fires in South Sudan",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 6.6665,
+      "lng": 27.9429,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034543&episodeid=5&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034544",
+      "title": "Forest fires in Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 7.983,
+      "lng": 23.9403,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034544&episodeid=4&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034564",
+      "title": "Forest fires in Côte d'Ivoire",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 9.2413,
+      "lng": -3.5634,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034564&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034579",
+      "title": "Forest fires in South Sudan",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 8.0213,
+      "lng": 25.4825,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034579&episodeid=2&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034591",
+      "title": "Forest fires in South Sudan",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 5.6391,
+      "lng": 28.2098,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034591&episodeid=2&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034592",
+      "title": "Forest fires in Ghana",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 9.1372,
+      "lng": -0.8885,
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034592&episodeid=2&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034528",
+      "title": "Forest fires in Australia",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": -16.1303,
+      "lng": 143.0517,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034528&episodeid=10&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034558",
+      "title": "Forest fires in Australia",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": -16.141,
+      "lng": 142.8909,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034558&episodeid=6&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034559",
+      "title": "Forest fires in Australia",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": -15.9814,
+      "lng": 142.9513,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034559&episodeid=6&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034570",
+      "title": "Forest fires in Australia",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": -29.9169,
+      "lng": 131.3354,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034570&episodeid=4&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034586",
+      "title": "Forest fires in Côte d'Ivoire",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 8.9329,
+      "lng": -3.7684,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034586&episodeid=2&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034598",
+      "title": "Forest fires in Ethiopia, South Sudan",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 7.2212,
+      "lng": 34.3871,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034598&episodeid=1&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034607",
+      "title": "Forest fires in Australia",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": -29.6596,
+      "lng": 131.0836,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034607&episodeid=1&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034530",
+      "title": "Forest fires in Australia",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": -16.7282,
+      "lng": 144.1828,
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034530&episodeid=9&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034533",
+      "title": "Forest fires in Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 7.8424,
+      "lng": 24.2679,
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034533&episodeid=5&eventtype=WF"
+    },
+    {
+      "id": "gdacs-wf-1034534",
+      "title": "Forest fires in Central African Republic",
+      "category": "WF",
+      "alertLevel": "green",
+      "lat": 9.0496,
+      "lng": 22.0834,
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1034534&episodeid=5&eventtype=WF"
     }
   ]
 }
